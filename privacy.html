@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy - izlio</title>
-<meta name="description" content="Privacy policy of izlio, an IPTV player for Android TV and Google TV. The app has no analytics, no ads and no tracking.">
+<meta name="description" content="Privacy policy of izlio, an IPTV player for Android TV and Google TV. No ads. Usage data and crash reports only with your consent.">
 <meta name="color-scheme" content="dark">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
@@ -14,16 +14,17 @@
 <nav aria-label="Main"><a href="index.html">Home</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a><a class="lang" href="tr/privacy.html" hreflang="tr">Türkçe</a></nav></header>
 <main class="page">
 <h1>Privacy Policy</h1>
-<p class="meta">Last updated: 2026-11-22</p>
+<p class="meta">Last updated: 2026-12-01</p>
 <p>This policy explains how the izlio app for Android TV and Google TV handles data. Baseflow Technology OÜ, Estonia ("we") is the publisher of the app and the data controller for this policy. The EU General Data Protection Regulation (GDPR) applies to this policy.</p>
 <h2>Short version</h2>
-<ul><li>We do not collect your data. The app has no account with us.</li><li>The app has no analytics, no advertising and no crash-reporting service.</li><li>We do not sell or share your data.</li></ul>
+<ul><li>The app has no account with us. Your provider login stays on your device.</li><li>The app has no advertising. It does not use the advertising ID.</li><li>The app sends usage counts and crash reports to Google Firebase only if you agree. The default answer is "No".</li><li>Google Play handles the payments for izlio Premium. We never see your card data.</li><li>We do not sell your data.</li></ul>
 <h2>What the app stores on your device</h2>
 <ul>
 <li>Your provider login. For Xtream Codes: server address, user name and password. For an M3U link: the playlist link. For an M3U file: only a reference to the file (the app does not copy the file). The app encrypts the password and the playlist link with a key in the Android Keystore.</li>
 <li>The channel, movie, series and program guide lists that your provider sends.</li>
 <li>Your favorites, your own lists, watch positions, guide reminders, hidden countries, groups and categories, and subtitle and audio settings (for example the last screen and language).</li>
 <li>A cache of images (logos and posters) from your provider.</li>
+<li>Your Premium state (free, trial, lifetime or yearly), the start date of the 7-day trial, the purchase tokens that Google Play gives, and your answer to the usage data question.</li>
 </ul>
 <p>The app turns off Android cloud backup and device-to-device transfer for this data. The data stays on this device.</p>
 <p>Signing out removes the login. Your favorites, lists and watch positions stay on the device until you clear the app data or uninstall the app.</p>
@@ -36,7 +37,30 @@
 <li>If you choose an external player (for example VLC or MX Player), the app gives the stream address to that player.</li>
 </ul>
 <p>The connection test in Settings contacts only your provider.</p>
-<p>The app does not send data to us or to any other third party.</p>
+<p>Apart from the usage data (only with your consent) and Google Play (see below), the app does not send data to us or to any other third party.</p>
+<h2>Usage data and crash reports</h2>
+<p>izlio can send crash reports and usage counts to Google Firebase (Firebase Analytics and Firebase Crashlytics). Google acts as our processor for this data.</p>
+<p>The app asks for your consent at the first start. The default answer is "No". Without your consent, the app sends nothing to Firebase. You can change your choice at any time in Settings, About, "Share usage data". The legal basis is your consent (GDPR Article 6(1)(a)).</p>
+<p>What the app sends:</p>
+<ul>
+<li>Crash reports: the type of the error, the place in the code, the app version and the device model and Android version. The app removes web addresses, host names, IP addresses, e-mail addresses and logins from the error text.</li>
+<li>Usage counts: for example, that a playlist import finished, how long a start of playback took, and which Premium features you use. The counts use fixed values and ranges, not free text.</li>
+<li>A random installation ID of Firebase and the Premium state of the app (free, trial, lifetime or yearly).</li>
+<li>When you buy Premium, Firebase records the purchase automatically: the product, the price and the currency.</li>
+</ul>
+<p>What the app never sends:</p>
+<ul>
+<li>The names of channels, movies, series, groups or playlists.</li>
+<li>Web addresses, host names or IP addresses of your provider.</li>
+<li>Your user name or your password.</li>
+<li>Your e-mail address.</li>
+<li>Your purchase token or your order number.</li>
+</ul>
+<p>Firebase receives your IP address when the app connects to it, like any web server. Google signals and ads personalization are off. Firebase Analytics keeps the events for 14 months. Firebase Crashlytics keeps crash reports for 90 days. Google can process this data outside the EU, for example in the United States. Google uses the EU-US Data Privacy Framework and the EU Standard Contractual Clauses for these transfers. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
+<h2>Payments and izlio Premium</h2>
+<p>izlio Premium is sold through Google Play as a lifetime purchase or a yearly subscription. Google Play handles the payment under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. The app and we never see or keep your card data.</p>
+<p>On your device, the app reads the list of your izlio purchases from Google Play to turn Premium on. The 7-day trial needs no payment and no card.</p>
+<p>Google Play gives us the order data that it shares with developers, for example the order number, the product, the price, the country and the date. We use this data to handle refunds and for our accounts and tax records. The legal basis is the contract with you and our legal duties (GDPR Article 6(1)(b) and (c)). We keep this data as long as tax law requires.</p>
 <h2>Phone login by QR code</h2>
 <p>You can type your login on your phone. The TV shows a QR code. The phone opens a short-lived page that the TV serves on your local network. The phone sends the login in encrypted form directly to the TV. The data does not go to the internet or to us. The code and its key are valid for 10 minutes; then the TV makes a new one.</p>
 <h2>Permissions</h2>
@@ -46,15 +70,16 @@
 <h2>No sale of data</h2>
 <p>We do not sell, rent or trade personal data. We do not use it for advertising.</p>
 <h2>Children</h2>
-<p>izlio is not made for children under 13. We do not knowingly collect data from children. We collect no data from anyone. If you think a child sent us data, write to us and we delete it.</p>
+<p>izlio is not made for children under 13. We do not knowingly collect data from children. If you think a child sent us data, write to us and we delete it.</p>
 <h2>When you contact us</h2>
 <p>If you write to <span class="mail" data-u="izlio" data-d="baseflow.ee">izlio [at] baseflow [dot] ee</span>, we use your e-mail address and your message only to answer you. The legal basis is our legitimate interest to answer support requests (GDPR Article 6(1)(f)). We delete support e-mails at the latest 24 months after the case is closed. We do not share them.</p>
 <h2>This website</h2>
 <p>This site is hosted on GitHub Pages (GitHub, Inc.). The site uses no cookies, no analytics and no tracking. GitHub can log your IP address for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>.</p>
 <h2>Your rights</h2>
-<p>Under the GDPR you can ask for access, correction, deletion, restriction and portability of your personal data, and you can object. The app sends no data to us, so we normally hold no data about you, except support e-mails. Write to <span class="mail" data-u="izlio" data-d="baseflow.ee">izlio [at] baseflow [dot] ee</span>. You can also complain to the Estonian Data Protection Inspectorate (Andmekaitse Inspektsioon, <a href="https://www.aki.ee">aki.ee</a>) or to the authority in your country.</p>
+<p>Under the GDPR you can ask for access, correction, deletion, restriction and portability of your personal data, and you can object. We normally hold only support e-mails and Play order data. Firebase usage data has no name and no e-mail address. To find it, send us the installation ID if you know it. You can withdraw your consent at any time in Settings, About, "Share usage data". The withdrawal does not change data that the app sent before. Write to <span class="mail" data-u="izlio" data-d="baseflow.ee">izlio [at] baseflow [dot] ee</span>. You can also complain to the Estonian Data Protection Inspectorate (Andmekaitse Inspektsioon, <a href="https://www.aki.ee">aki.ee</a>) or to the authority in your country.</p>
 <h2>Delete your data</h2>
-<p>Choose Sign out in the app to remove the login. To remove all data, clear the app data in Android Settings or uninstall the app. See the <a href="support.html">support page</a>.</p>
+<p>Choose Sign out in the app to remove the login. To remove all data on the device, clear the app data in Android Settings or uninstall the app. See the <a href="support.html">support page</a>.</p>
+<p>To ask for the deletion of your usage data in Firebase, write to us. Include the installation ID if you know it.</p>
 <h2>Changes</h2>
 <p>If this policy changes, we publish the new text here and change the date above.</p>
 <h2>Contact</h2>

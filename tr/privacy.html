@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gizlilik Politikası - izlio</title>
-<meta name="description" content="Android TV ve Google TV için IPTV oynatıcı izlio'nun gizlilik politikası. Uygulamada analiz, reklam veya izleme yoktur.">
+<meta name="description" content="Android TV ve Google TV için IPTV oynatıcı izlio'nun gizlilik politikası. Reklam yok. Kullanım verisi ve çökme raporları yalnız iznin ile.">
 <meta name="color-scheme" content="dark">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../style.css">
@@ -14,16 +14,17 @@
 <nav aria-label="Main"><a href="index.html">Ana sayfa</a><a href="privacy.html">Gizlilik</a><a href="support.html">Destek</a><a class="lang" href="../privacy.html" hreflang="en">English</a></nav></header>
 <main class="page">
 <h1>Gizlilik Politikası</h1>
-<p class="meta">Son güncelleme: 2026-11-22</p>
+<p class="meta">Son güncelleme: 2026-12-01</p>
 <p>Bu metin, Android TV ve Google TV için izlio uygulamasının veriyi nasıl işlediğini anlatır. Estonya merkezli Baseflow Technology OÜ ("biz"), uygulamayı yayınlayan ve bu politika için veri sorumlusudur. Bu politikaya AB Genel Veri Koruma Tüzüğü (GDPR) uygulanır.</p>
 <h2>Kısa özet</h2>
-<ul><li>Verini toplamayız. Uygulamanın bizde bir hesabı yoktur.</li><li>Uygulamada analiz, reklam veya çökme raporlama hizmeti yoktur.</li><li>Verini satmayız ve paylaşmayız.</li></ul>
+<ul><li>Uygulamanın bizde bir hesabı yoktur. Sağlayıcı girişin cihazında kalır.</li><li>Uygulamada reklam yoktur. Uygulama reklam kimliğini kullanmaz.</li><li>Uygulama kullanım sayılarını ve çökme raporlarını yalnız izin verirsen Google Firebase'e gönderir. Varsayılan cevap "Hayır" olur.</li><li>izlio Premium ödemelerini Google Play yapar. Kart bilgilerini hiçbir zaman görmeyiz.</li><li>Verini satmayız.</li></ul>
 <h2>Uygulama cihazında neyi saklar</h2>
 <ul>
 <li>Sağlayıcı girişin. Xtream Codes için: sunucu adresi, kullanıcı adı ve parola. M3U bağlantısı için: liste bağlantısı. M3U dosyası için: yalnızca dosyaya bir referans (uygulama dosyayı kopyalamaz). Uygulama parolayı ve liste bağlantısını Android Keystore'daki bir anahtarla şifreler.</li>
 <li>Sağlayıcının gönderdiği kanal, film, dizi ve program rehberi listeleri.</li>
 <li>Favorilerin, kendi listelerin, izleme konumların, rehber hatırlatmaların, gizlediğin ülkelerin, grupların ve kategorilerin, ayrıca altyazı ve ses ayarların (örneğin son ekran ve dil).</li>
 <li>Sağlayıcından gelen görsellerin (logo ve afiş) önbelleği.</li>
+<li>Premium durumun (ücretsiz, deneme, ömür boyu veya yıllık), 7 günlük denemenin başlangıç tarihi, Google Play'in verdiği satın alma belirteçleri ve kullanım verisi sorusuna cevabın.</li>
 </ul>
 <p>Uygulama bu veri için Android bulut yedeklemesini ve cihazdan cihaza aktarımı kapatır. Veri bu cihazda kalır.</p>
 <p>Çıkış yapmak girişi kaldırır. Favorilerin, listelerin ve izleme konumların, uygulama verisini temizleyene veya uygulamayı kaldırana dek cihazda kalır.</p>
@@ -36,7 +37,30 @@
 <li>Harici oynatıcı seçersen (örneğin VLC veya MX Player) uygulama yayın adresini o oynatıcıya verir.</li>
 </ul>
 <p>Ayarlar'daki bağlantı testi yalnız sağlayıcınla iletişim kurar.</p>
-<p>Uygulama bize veya başka bir üçüncü tarafa veri göndermez.</p>
+<p>Kullanım verisi (yalnız iznin ile) ve Google Play (aşağıya bak) dışında uygulama bize veya başka bir üçüncü tarafa veri göndermez.</p>
+<h2>Kullanım verisi ve çökme raporları</h2>
+<p>izlio, çökme raporlarını ve kullanım sayılarını Google Firebase'e (Firebase Analytics ve Firebase Crashlytics) gönderebilir. Bu veriyi Google bizim adımıza işler (veri işleyen).</p>
+<p>Uygulama ilk açılışta senden izin ister. Varsayılan cevap "Hayır" olur. İzin vermezsen uygulama Firebase'e hiçbir şey göndermez. Seçimini istediğin zaman Ayarlar, Hakkında, "Kullanım verisi paylaş" bölümünden değiştirebilirsin. Hukuki dayanak senin iznindir (GDPR Madde 6(1)(a)).</p>
+<p>Uygulamanın gönderdikleri:</p>
+<ul>
+<li>Çökme raporları: hatanın türü, koddaki yeri, uygulama sürümü, cihaz modeli ve Android sürümü. Uygulama hata metninden web adreslerini, sunucu adlarını, IP adreslerini, e-posta adreslerini ve giriş bilgilerini siler.</li>
+<li>Kullanım sayıları: örneğin bir oynatma listesi içe aktarımının bittiği, oynatmanın ne kadar sürede başladığı ve hangi Premium özellikleri kullandığın. Sayılar serbest metin değil, sabit değerler ve aralıklar kullanır.</li>
+<li>Firebase'in rastgele kurulum kimliği ve uygulamanın Premium durumu (ücretsiz, deneme, ömür boyu veya yıllık).</li>
+<li>Premium satın aldığında Firebase satın almayı kendiliğinden kaydeder: ürün, fiyat ve para birimi.</li>
+</ul>
+<p>Uygulamanın hiçbir zaman göndermedikleri:</p>
+<ul>
+<li>Kanal, film, dizi, grup veya oynatma listesi adları.</li>
+<li>Sağlayıcının web adresleri, sunucu adları veya IP adresleri.</li>
+<li>Kullanıcı adın ve parolan.</li>
+<li>E-posta adresin.</li>
+<li>Satın alma belirtecin ve sipariş numaran.</li>
+</ul>
+<p>Uygulama Firebase'e bağlandığında Firebase, her web sunucusu gibi IP adresini alır. Google sinyalleri ve reklam kişiselleştirmesi kapalıdır. Firebase Analytics olayları 14 ay saklar. Firebase Crashlytics çökme raporlarını 90 gün saklar. Google bu veriyi AB dışında, örneğin ABD'de işleyebilir. Google bu aktarımlar için AB-ABD Veri Gizliliği Çerçevesi'ni ve AB Standart Sözleşme Maddeleri'ni kullanır. <a href="https://firebase.google.com/support/privacy">Firebase gizlilik ve güvenlik sayfasına</a> bak.</p>
+<h2>Ödemeler ve izlio Premium</h2>
+<p>izlio Premium, Google Play üzerinden ömür boyu satın alma veya yıllık abonelik olarak satılır. Ödemeyi Google Play, <a href="https://policies.google.com/privacy?hl=tr">Google Gizlilik Politikası</a> ile yapar. Uygulama ve biz kart bilgilerini hiçbir zaman görmeyiz ve saklamayız.</p>
+<p>Uygulama, Premium'u açmak için cihazındaki Google Play'den izlio satın alımlarının listesini okur. 7 günlük deneme ödeme ve kart gerektirmez.</p>
+<p>Google Play, geliştiricilerle paylaştığı sipariş verisini bize verir; örneğin sipariş numarası, ürün, fiyat, ülke ve tarih. Bu veriyi iadeler için ve muhasebe ve vergi kayıtlarımız için kullanırız. Hukuki dayanak seninle olan sözleşme ve yasal yükümlülüklerimizdir (GDPR Madde 6(1)(b) ve (c)). Bu veriyi vergi kanununun istediği süre boyunca saklarız.</p>
 <h2>QR kodla telefondan giriş</h2>
 <p>Girişini telefonda yazabilirsin. TV bir QR kod gösterir. Telefon, TV'nin yerel ağında sunduğu kısa ömürlü bir sayfayı açar. Telefon girişi şifreli olarak doğrudan TV'ye gönderir. Veri internete veya bize gitmez. Kod ve anahtarı 10 dakika geçerlidir; sonra TV yenisini yapar.</p>
 <h2>İzinler</h2>
@@ -46,15 +70,16 @@
 <h2>Veri satışı yok</h2>
 <p>Kişisel veriyi satmayız, kiralamayız ve takas etmeyiz. Reklam için kullanmayız.</p>
 <h2>Çocuklar</h2>
-<p>izlio 13 yaşından küçük çocuklar için yapılmadı. Çocuklardan bilerek veri toplamayız. Kimseden veri toplamayız. Bir çocuğun bize veri gönderdiğini düşünüyorsan bize yaz, sileriz.</p>
+<p>izlio 13 yaşından küçük çocuklar için yapılmadı. Çocuklardan bilerek veri toplamayız. Bir çocuğun bize veri gönderdiğini düşünüyorsan bize yaz, sileriz.</p>
 <h2>Bize yazdığında</h2>
 <p><span class="mail" data-u="izlio" data-d="baseflow.ee">izlio [at] baseflow [dot] ee</span> adresine yazarsan, e-posta adresini ve mesajını yalnız sana cevap vermek için kullanırız. Hukuki dayanak, destek taleplerine cevap verme meşru menfaatimizdir (GDPR Madde 6(1)(f)). Destek e-postalarını, dosya kapandıktan sonra en geç 24 ayda sileriz. Bunları paylaşmayız.</p>
 <h2>Bu internet sitesi</h2>
 <p>Bu site GitHub Pages'te (GitHub, Inc.) barındırılır. Sitede çerez, analiz ve izleme yoktur. GitHub, güvenlik için IP adresini kaydedebilir. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub gizlilik bildirimine</a> bak.</p>
 <h2>Hakların</h2>
-<p>GDPR uyarınca kişisel verinin için erişim, düzeltme, silme, işlemeyi kısıtlama ve taşınabilirlik isteyebilirsin ve itiraz edebilirsin. Uygulama bize veri göndermediği için, destek e-postaları dışında normalde hakkında veri tutmayız. <span class="mail" data-u="izlio" data-d="baseflow.ee">izlio [at] baseflow [dot] ee</span> adresine yaz. Ayrıca Estonya Veri Koruma Müfettişliği'ne (Andmekaitse Inspektsioon, <a href="https://www.aki.ee">aki.ee</a>) veya kendi ülkenin yetkilisine şikâyet edebilirsin.</p>
+<p>GDPR uyarınca kişisel verinin için erişim, düzeltme, silme, işlemeyi kısıtlama ve taşınabilirlik isteyebilirsin ve itiraz edebilirsin. Normalde yalnız destek e-postalarını ve Play sipariş verisini tutarız. Firebase kullanım verisinde ad ve e-posta adresi yoktur. Bu veriyi bulmamız için biliyorsan kurulum kimliğini gönder. İznini istediğin zaman Ayarlar, Hakkında, "Kullanım verisi paylaş" bölümünden geri alabilirsin. Geri alma, uygulamanın daha önce gönderdiği veriyi değiştirmez. <span class="mail" data-u="izlio" data-d="baseflow.ee">izlio [at] baseflow [dot] ee</span> adresine yaz. Ayrıca Estonya Veri Koruma Müfettişliği'ne (Andmekaitse Inspektsioon, <a href="https://www.aki.ee">aki.ee</a>) veya kendi ülkenin yetkilisine şikâyet edebilirsin.</p>
 <h2>Verini sil</h2>
-<p>Girişi kaldırmak için uygulamada Çıkış yap'ı seç. Tüm veriyi silmek için Android Ayarlar'da uygulama verisini temizle veya uygulamayı kaldır. <a href="support.html">Destek sayfasına</a> bak.</p>
+<p>Girişi kaldırmak için uygulamada Çıkış yap'ı seç. Cihazdaki tüm veriyi silmek için Android Ayarlar'da uygulama verisini temizle veya uygulamayı kaldır. <a href="support.html">Destek sayfasına</a> bak.</p>
+<p>Firebase'teki kullanım verinin silinmesini istemek için bize yaz. Biliyorsan kurulum kimliğini ekle.</p>
 <h2>Değişiklikler</h2>
 <p>Politika değişirse yeni metni burada yayınlar ve yukarıdaki tarihi değiştiririz.</p>
 <h2>İletişim</h2>
