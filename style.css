@@ -51,8 +51,10 @@ nav .lang{border:1px solid var(--line);border-radius:999px;padding:6px 16px;colo
 @media (min-width:1100px){.hero{grid-template-columns:minmax(0,4fr) minmax(0,8fr);align-items:start;gap:clamp(48px,4.5vw,64px)}}
 .hero h1{max-width:14ch}
 .hero .tagline{margin-top:24px;font-size:clamp(20px,1.8vw,24px);color:var(--soft);max-width:44ch}
-.soon{display:inline-flex;align-items:center;gap:12px;margin-top:32px;background:var(--accent);color:var(--accent-ink);border-radius:999px;padding:14px 28px;font-weight:800;font-size:17px}
-.soon svg{flex:none}
+.store{display:inline-flex;align-items:center;gap:12px;margin-top:32px;background:var(--accent);color:var(--accent-ink);border-radius:999px;padding:14px 28px;font-weight:800;font-size:17px;text-decoration:none}
+.store:hover{filter:brightness(1.08)}
+.store:focus-visible{border-radius:999px}
+.store svg{flex:none}
 .hero .quiet{margin-top:20px;color:var(--muted);max-width:46ch}
 .hero .platforms{margin-top:12px;color:var(--muted);font-size:14px}
 
@@ -149,9 +151,9 @@ figure.tv figcaption{margin-top:14px;color:var(--muted);font-size:14px}
 
 /* Closing */
 .closing{text-align:center;padding-bottom:clamp(24px,4vw,48px)}
-.closing .soon{color:var(--accent-ink);font-size:clamp(19px,2vw,24px);padding:18px 36px;margin-top:0}
+.closing .store{color:var(--accent-ink);font-size:clamp(19px,2vw,24px);padding:18px 36px;margin-top:0}
 .closing p{margin-top:20px;color:var(--soft)}
-.closing .soon+p{margin-top:28px}
+.closing .store+p{margin-top:28px}
 
 .visually-hidden{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 
