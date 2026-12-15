@@ -57,15 +57,8 @@
 <li>Watch positions, with the title, the season and the episode.</li>
 <li>Audio, subtitle and picture format choices for a series or a channel.</li>
 <li>Some settings that describe your taste: audio and subtitle language, sort order and "hide broken".</li>
-<li>Your provider logins (server address, user name and password, or the M3U link). The app does not copy an M3U file, only a link.</li>
 </ul>
-<p>This data does not include the channel, movie and series lists of your provider, your images, device settings or the parental PIN. These stay on the device. The synced rows hold no web address. The rows use identifiers of your provider (for example item numbers), not web addresses.</p>
-<p>Provider logins on the server:</p>
-<ul>
-<li>The app sends a provider login to a function of ours over HTTPS. The function encrypts it with a key of Google Cloud KMS and stores only the encrypted data. A client cannot read that store. A new device of the same account can get the login after sign-in.</li>
-<li>We cannot give a mathematical guarantee that nobody can read the login. Google holds the encryption key of our project. A person with administrator access to our project can decrypt the login.</li>
-<li>If you delete a list, the app deletes its stored login.</li>
-</ul>
+<p>Your provider logins (server address, user name, password and playlist link) stay on the device. They do not sync and do not go to our servers. The synced data also does not include the channel, movie and series lists of your provider, your images, device settings or the parental PIN. These stay on the device. The synced rows hold no web address. The rows use identifiers of your provider (for example item numbers), not web addresses.</p>
 <p>Where the data is. The account data is in Google Firebase (Cloud Firestore in the EU multi-region eur3, Cloud Functions in europe-west1, Belgium). Google is our processor. Firestore rules let only the signed-in owner read and write the sync data of the account. Google can process some data outside the EU, for example in the United States, under the EU-US Data Privacy Framework and the EU Standard Contractual Clauses. We keep the synced data until you change it, you delete it or you delete the account.</p>
 <p>Premium on the account:</p>
 <ul>
@@ -75,7 +68,7 @@
 <li>Google Play and the Amazon Appstore handle the payment. See "Payments and izlio Premium".</li>
 </ul>
 <p>Sign in a TV with your phone. The TV shows a QR code and a short code. A signed-in phone approves it. For this, the server keeps a session for 10 minutes. The session has a hash of a secret, the short code and the random user ID of the account. If the phone sends it, the session also has the masked e-mail address (for example q•••@example.com), so that the TV can show it. The session ends when the TV takes its sign-in token (once) or after 10 minutes.</p>
-<p>Delete your account. Open Settings in the app, choose your account and delete it. The server then deletes the sync data, the stored provider logins, the hash of your e-mail address, open TV sessions, the purchase links and the account in Firebase Authentication. The server keeps a marker of the deleted account for 1 day. The marker has only the random user ID and the time. The data on your devices stays. The store keeps your purchase. If you sign in again later, you start a new account and can link the purchase again. You can also ask us to delete the account (see "Your rights").</p>
+<p>Delete your account. Open Settings in the app, choose your account and delete it. The server then deletes your sync data, the hash of your e-mail address, open TV sessions, the purchase links and the account in Firebase Authentication. The server keeps a marker of the deleted account for 1 day. The marker has only the random user ID and the time. The data on your devices stays. The store keeps your purchase. If you sign in again later, you start a new account and can link the purchase again. You can also ask us to delete the account (see "Your rights").</p>
 <h2>Usage data and crash reports</h2>
 <p>izlio can send crash reports and usage counts to Google Firebase (Firebase Analytics and Firebase Crashlytics). Google acts as our processor for this data.</p>
 <p>The app asks for your consent at the first start. The default answer is "No". Without your consent, the app sends nothing to Firebase. You can change your choice at any time in Settings, About, "Share usage data". The legal basis is your consent (GDPR Article 6(1)(a)).</p>

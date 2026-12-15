@@ -57,15 +57,8 @@
 <li>İzleme konumların; başlık, sezon ve bölümle birlikte.</li>
 <li>Bir dizi veya kanal için ses, altyazı ve görüntü biçimi seçimlerin.</li>
 <li>Zevkini anlatan bazı ayarlar: ses ve altyazı dili, sıralama düzeni ve "bozuk olanları gizle".</li>
-<li>Sağlayıcı girişlerin (sunucu adresi, kullanıcı adı ve parola veya M3U bağlantısı). Uygulama M3U dosyasını kopyalamaz, yalnız bağlantıyı kopyalar.</li>
 </ul>
-<p>Bu veride sağlayıcının kanal, film ve dizi listeleri, görseller, cihaz ayarları ve ebeveyn PIN'i yoktur. Bunlar cihazda kalır. Senkronize satırlarda web adresi yoktur. Satırlar, web adresi yerine sağlayıcının kimliklerini (örneğin öğe numaralarını) kullanır.</p>
-<p>Sağlayıcı girişleri sunucuda:</p>
-<ul>
-<li>Uygulama sağlayıcı girişini HTTPS ile bizim bir işlevimize gönderir. İşlev girişi Google Cloud KMS anahtarıyla şifreler ve yalnız şifreli veriyi saklar. Hiçbir istemci bu depoyu okuyamaz. Aynı hesabın yeni bir cihazı, giriş yaptıktan sonra bu girişi alabilir.</li>
-<li>Kimsenin girişi okuyamayacağına dair matematiksel bir garanti veremeyiz. Projemizin şifreleme anahtarını Google tutar. Projemizde yönetici erişimi olan biri girişin şifresini çözebilir.</li>
-<li>Bir listeyi silersen uygulama o listenin saklanan girişini de siler.</li>
-</ul>
+<p>Sağlayıcı girişlerin (sunucu adresi, kullanıcı adı, parola ve liste bağlantısı) cihazında kalır. Senkronize olmaz ve sunucularımıza gitmez. Senkronize veride ayrıca sağlayıcının kanal, film ve dizi listeleri, görseller, cihaz ayarları ve ebeveyn PIN'i yoktur. Bunlar cihazda kalır. Senkronize satırlarda web adresi yoktur. Satırlar, web adresi yerine sağlayıcının kimliklerini (örneğin öğe numaralarını) kullanır.</p>
 <p>Veri nerede. Hesap verisi Google Firebase'dedir (Cloud Firestore AB çoklu bölgesi eur3'te, Cloud Functions europe-west1'de, yani Belçika'da). Google bizim adımıza işleyen taraftır (veri işleyen). Firestore kuralları, hesabın senkronizasyon verisini yalnız giriş yapmış sahibinin okumasına ve yazmasına izin verir. Google bazı veriyi AB dışında, örneğin ABD'de, AB-ABD Veri Gizliliği Çerçevesi ve AB Standart Sözleşme Maddeleri kapsamında işleyebilir. Senkronize veriyi, sen değiştirene, silene veya hesabı silene kadar saklarız.</p>
 <p>Hesapta Premium:</p>
 <ul>
@@ -75,7 +68,7 @@
 <li>Ödemeyi Google Play ve Amazon Appstore yapar. "Ödemeler ve izlio Premium" bölümüne bak.</li>
 </ul>
 <p>Telefonunla bir TV'de giriş yapma. TV bir QR kod ve kısa bir kod gösterir. Giriş yapmış telefon bunu onaylar. Bunun için sunucu 10 dakikalık bir oturum tutar. Oturumda bir sırrın özeti, kısa kod ve hesabın rastgele kullanıcı kimliği bulunur. Telefon gönderirse oturumda maskelenmiş e-posta adresi de olur (örneğin q•••@example.com); böylece TV bunu gösterebilir. Oturum, TV giriş belirtecini aldığında (bir kez) veya 10 dakika sonra biter.</p>
-<p>Hesabını sil. Uygulamada Ayarlar'ı aç, hesabını seç ve sil. Sunucu bunun üzerine senkronizasyon verisini, saklanan sağlayıcı girişlerini, e-posta adresinin özetini, açık TV oturumlarını, satın alma bağlantılarını ve Firebase Authentication'daki hesabı siler. Sunucu, silinen hesabın bir işaretini 1 gün saklar. İşarette yalnız rastgele kullanıcı kimliği ve zaman vardır. Cihazlarındaki veri kalır. Mağaza satın alımını tutar. Daha sonra yeniden giriş yaparsan yeni bir hesap açarsın ve satın alımı yeniden bağlayabilirsin. Hesabın silinmesini bizden de isteyebilirsin ("Hakların" bölümüne bak).</p>
+<p>Hesabını sil. Uygulamada Ayarlar'ı aç, hesabını seç ve sil. Sunucu bunun üzerine senkronizasyon verini, e-posta adresinin özetini, açık TV oturumlarını, satın alma bağlantılarını ve Firebase Authentication'daki hesabı siler. Sunucu, silinen hesabın bir işaretini 1 gün saklar. İşarette yalnız rastgele kullanıcı kimliği ve zaman vardır. Cihazlarındaki veri kalır. Mağaza satın alımını tutar. Daha sonra yeniden giriş yaparsan yeni bir hesap açarsın ve satın alımı yeniden bağlayabilirsin. Hesabın silinmesini bizden de isteyebilirsin ("Hakların" bölümüne bak).</p>
 <h2>Kullanım verisi ve çökme raporları</h2>
 <p>izlio, çökme raporlarını ve kullanım sayılarını Google Firebase'e (Firebase Analytics ve Firebase Crashlytics) gönderebilir. Bu veriyi Google bizim adımıza işler (veri işleyen).</p>
 <p>Uygulama ilk açılışta senden izin ister. Varsayılan cevap "Hayır" olur. İzin vermezsen uygulama Firebase'e hiçbir şey göndermez. Seçimini istediğin zaman Ayarlar, Hakkında, "Kullanım verisi paylaş" bölümünden değiştirebilirsin. Hukuki dayanak senin iznindir (GDPR Madde 6(1)(a)).</p>
