@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy - izlio</title>
-<meta name="description" content="Privacy policy of izlio, an IPTV player for Android TV and Google TV. No ads. Usage data and crash reports only with your consent.">
+<meta name="description" content="Privacy policy of izlio, an IPTV player for Android TV and Google TV. No ads. An account is optional. Usage data and crash reports only with your consent.">
 <meta name="color-scheme" content="dark">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
@@ -14,10 +14,10 @@
 <nav aria-label="Main"><a href="index.html">Home</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a><a class="lang" href="tr/privacy.html" hreflang="tr">Türkçe</a></nav></header>
 <main class="page">
 <h1>Privacy Policy</h1>
-<p class="meta">Last updated: 2026-12-01</p>
+<p class="meta">Last updated: 2026-12-15</p>
 <p>This policy explains how the izlio app for Android TV and Google TV handles data. Baseflow Technology OÜ, Estonia ("we") is the publisher of the app and the data controller for this policy. The EU General Data Protection Regulation (GDPR) applies to this policy.</p>
 <h2>Short version</h2>
-<ul><li>The app has no account with us. Your provider login stays on your device.</li><li>The app has no advertising. It does not use the advertising ID.</li><li>The app sends usage counts and crash reports to Google Firebase only if you agree. The default answer is "No".</li><li>Google Play handles the payments for izlio Premium. We never see your card data.</li><li>We do not sell your data.</li></ul>
+<ul><li>An izlio account is optional. Without an account, all your data stays on your device and the app sends nothing to us. With an account, your e-mail address and the data that you choose to sync go to our servers in the EU.</li><li>The app has no advertising. It does not use the advertising ID.</li><li>The app sends usage counts and crash reports to Google Firebase only if you agree. The default answer is "No".</li><li>Google Play and the Amazon Appstore handle the payments for izlio Premium. We never see your card data.</li><li>We do not sell your data.</li></ul>
 <h2>What the app stores on your device</h2>
 <ul>
 <li>Your provider login. For Xtream Codes: server address, user name and password. For an M3U link: the playlist link. For an M3U file: only a reference to the file (the app does not copy the file). The app encrypts the password and the playlist link with a key in the Android Keystore.</li>
@@ -25,9 +25,10 @@
 <li>Your favorites, your own lists, watch positions, guide reminders, hidden countries, groups and categories, and subtitle and audio settings (for example the last screen and language).</li>
 <li>A cache of images (logos and posters) from your provider.</li>
 <li>Your Premium state (free, trial, lifetime or yearly), the start date of the 7-day trial, the purchase tokens that Google Play gives, and your answer to the usage data question.</li>
+<li>If you use an account: the e-mail address that you signed in with and the sign-in state.</li>
 </ul>
 <p>The app turns off Android cloud backup and device-to-device transfer for this data. The data stays on this device.</p>
-<p>Signing out removes the login. Your favorites, lists and watch positions stay on the device until you clear the app data or uninstall the app.</p>
+<p>Choosing Sign out for your provider removes the provider login. Your favorites, lists and watch positions stay on the device until you clear the app data or uninstall the app. Signing out of an izlio account is a separate action (see "Account and sync").</p>
 <h2>What leaves your device</h2>
 <p>The app connects to the internet only to get content that you asked for:</p>
 <ul>
@@ -37,7 +38,44 @@
 <li>If you choose an external player (for example VLC or MX Player), the app gives the stream address to that player.</li>
 </ul>
 <p>The connection test in Settings contacts only your provider.</p>
-<p>Apart from the usage data (only with your consent) and Google Play (see below), the app does not send data to us or to any other third party.</p>
+<p>Apart from the usage data (only with your consent), Google Play, the Amazon Appstore and the functions of an izlio account (see "Account and sync" and "Phone login by QR code"), the app does not send data to us or to any other third party. Without an account, the app does not connect to our servers, except for the phone login by QR code.</p>
+<h2 id="account">Account and sync</h2>
+<p>An izlio account is optional. You do not need it to watch. Without an account, everything stays on your device as before. The legal basis for the account data below is the contract with you to give the account functions (GDPR Article 6(1)(b)). For the limits against abuse we use our legitimate interest to protect the service (GDPR Article 6(1)(f)).</p>
+<p>Sign-in by e-mail code:</p>
+<ul>
+<li>You enter your e-mail address. There is no password. We send a 6-digit code to that address. The code is valid for 10 minutes. You have 5 tries.</li>
+<li>The e-mail has the code, the time of the request and the device (the kind: TV, phone or tablet, and the model). The app sends the device kind, the device model and the time zone only so that the e-mail can show them. The server does not store them and does not write them to a log. The server sends them only to your own address.</li>
+<li>Our e-mail provider, Resend (sending domain mail.baseflow.ee, region eu-west-1), sends the e-mail. It receives your address and the text of the e-mail. Resend keeps delivery records under its own <a href="https://resend.com/legal/privacy-policy">privacy policy</a>.</li>
+<li>The server keeps the code only as a salted hash. It deletes the code after the first right entry or after it expires.</li>
+<li>The server does not keep your e-mail address in clear text. It keeps a hash of the address (SHA-256) and a random user ID. The account record in Firebase Authentication holds only this random ID, not your address. The app keeps your address on your device to show it to you.</li>
+<li>To limit abuse, the server counts the requests for each hashed e-mail address and each hashed IP address. These counters hold only time stamps. The server deletes them after 1 hour for an IP address and after 1 day for an e-mail address. Google deletes these records automatically, with a delay of up to about 1 day.</li>
+</ul>
+<p>What syncs when you are signed in. The app copies this data to our servers and to your other devices that use the same account:</p>
+<ul>
+<li>Your favorites and your own lists (with their names).</li>
+<li>Hidden channels, hidden groups and categories, and your choices for "Continue watching".</li>
+<li>Watch positions, with the title, the season and the episode.</li>
+<li>Audio, subtitle and picture format choices for a series or a channel.</li>
+<li>Some settings that describe your taste: audio and subtitle language, sort order and "hide broken".</li>
+<li>Your provider logins (server address, user name and password, or the M3U link). The app does not copy an M3U file, only a link.</li>
+</ul>
+<p>This data does not include the channel, movie and series lists of your provider, your images, device settings or the parental PIN. These stay on the device. The synced rows hold no web address. The rows use identifiers of your provider (for example item numbers), not web addresses.</p>
+<p>Provider logins on the server:</p>
+<ul>
+<li>The app sends a provider login to a function of ours over HTTPS. The function encrypts it with a key of Google Cloud KMS and stores only the encrypted data. A client cannot read that store. A new device of the same account can get the login after sign-in.</li>
+<li>We cannot give a mathematical guarantee that nobody can read the login. Google holds the encryption key of our project. A person with administrator access to our project can decrypt the login.</li>
+<li>If you delete a list, the app deletes its stored login.</li>
+</ul>
+<p>Where the data is. The account data is in Google Firebase (Cloud Firestore in the EU multi-region eur3, Cloud Functions in europe-west1, Belgium). Google is our processor. Firestore rules let only the signed-in owner read and write the sync data of the account. Google can process some data outside the EU, for example in the United States, under the EU-US Data Privacy Framework and the EU Standard Contractual Clauses. We keep the synced data until you change it, you delete it or you delete the account.</p>
+<p>Premium on the account:</p>
+<ul>
+<li>When you buy or restore Premium, the app can link the purchase to your account. For Google Play, the app sends the purchase token to our function. The function checks it with the Google Play Developer API and confirms the purchase to Google Play. For the Amazon Appstore, the app sends the receipt ID and the Amazon user ID. The function checks them with the Amazon Receipt Verification Service.</li>
+<li>We store the product, the kind (lifetime or yearly), the end date and the state (for example active, expired or refunded) with your user ID. We store a hash of the purchase token or the receipt ID, not the token itself. For an Amazon purchase we also store the Amazon user ID. Google Play sends us notifications about renewals, cancellations and refunds, and we update the state.</li>
+<li>One purchase belongs to one account. Premium on the account works on all your devices. The app keeps the last state for 7 days for offline use.</li>
+<li>Google Play and the Amazon Appstore handle the payment. See "Payments and izlio Premium".</li>
+</ul>
+<p>Sign in a TV with your phone. The TV shows a QR code and a short code. A signed-in phone approves it. For this, the server keeps a session for 10 minutes. The session has a hash of a secret, the short code and the random user ID of the account. If the phone sends it, the session also has the masked e-mail address (for example q•••@example.com), so that the TV can show it. The session ends when the TV takes its sign-in token (once) or after 10 minutes.</p>
+<p>Delete your account. Open Settings in the app, choose your account and delete it. The server then deletes the sync data, the stored provider logins, the hash of your e-mail address, open TV sessions, the purchase links and the account in Firebase Authentication. The server keeps a marker of the deleted account for 1 day. The marker has only the random user ID and the time. The data on your devices stays. The store keeps your purchase. If you sign in again later, you start a new account and can link the purchase again. You can also ask us to delete the account (see "Your rights").</p>
 <h2>Usage data and crash reports</h2>
 <p>izlio can send crash reports and usage counts to Google Firebase (Firebase Analytics and Firebase Crashlytics). Google acts as our processor for this data.</p>
 <p>The app asks for your consent at the first start. The default answer is "No". Without your consent, the app sends nothing to Firebase. You can change your choice at any time in Settings, About, "Share usage data". The legal basis is your consent (GDPR Article 6(1)(a)).</p>
@@ -48,7 +86,7 @@
 <li>A random installation ID of Firebase and the Premium state of the app (free, trial, lifetime or yearly).</li>
 <li>When you buy Premium, Firebase records the purchase automatically: the product, the price and the currency.</li>
 </ul>
-<p>What the app never sends:</p>
+<p>What the app never sends to Firebase Analytics or Firebase Crashlytics:</p>
 <ul>
 <li>The names of channels, movies, series, groups or playlists.</li>
 <li>Web addresses, host names or IP addresses of your provider.</li>
@@ -56,13 +94,22 @@
 <li>Your e-mail address.</li>
 <li>Your purchase token or your order number.</li>
 </ul>
+<p>The functions of an izlio account are separate from this. The sign-in, the sync and the Premium link send your e-mail address, your synced data and your purchase data to our own backend, as "Account and sync" describes. They do not go to Firebase Analytics or Crashlytics.</p>
 <p>Firebase receives your IP address when the app connects to it, like any web server. Google signals and ads personalization are off. Firebase Analytics keeps the events for 14 months. Firebase Crashlytics keeps crash reports for 90 days. Google can process this data outside the EU, for example in the United States. Google uses the EU-US Data Privacy Framework and the EU Standard Contractual Clauses for these transfers. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
 <h2>Payments and izlio Premium</h2>
 <p>izlio Premium is sold through Google Play as a lifetime purchase or a yearly subscription. Google Play handles the payment under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. The app and we never see or keep your card data.</p>
-<p>On your device, the app reads the list of your izlio purchases from Google Play to turn Premium on. The 7-day trial needs no payment and no card.</p>
+<p>On your device, the app reads the list of your izlio purchases from Google Play to turn Premium on. The 7-day trial needs no payment and no card. In the Amazon Appstore build, Amazon sells Premium and handles the payment under its own privacy policy. We never see or keep your card data there either.</p>
 <p>Google Play gives us the order data that it shares with developers, for example the order number, the product, the price, the country and the date. We use this data to handle refunds and for our accounts and tax records. The legal basis is the contract with you and our legal duties (GDPR Article 6(1)(b) and (c)). We keep this data as long as tax law requires.</p>
 <h2>Phone login by QR code</h2>
-<p>You can type your login on your phone. The TV shows a QR code. The phone opens a short-lived page that the TV serves on your local network. The phone sends the login in encrypted form directly to the TV. The data does not go to the internet or to us. The code and its key are valid for 10 minutes; then the TV makes a new one.</p>
+<p>You can type your provider login on your phone. The TV shows a QR code. The code opens a page on izlio.web.app (Google Firebase Hosting). The phone and the TV do not connect to each other. They use a relay function of ours (qrRelay, europe-west1) on the internet.</p>
+<ul>
+<li>The TV makes a random key. The key is only in the part of the web address after the "#". Your browser does not send this part to any server.</li>
+<li>The page on the phone encrypts the login with this key before it sends it. The relay stores only the encrypted data. It cannot read the login or the password.</li>
+<li>The relay also stores a random session ID, a hash of a secret that only the TV knows, and the state of the session. The TV takes the encrypted data once. The relay then deletes it. The session ends after 10 minutes at the latest, or 1 minute after the TV reports the result. Google deletes the expired record automatically, with a delay of up to about 1 day.</li>
+<li>If the phone has an izlio account, the TV can get a sealed sign-in link in the same session. The relay cannot read it either.</li>
+<li>Like any web server, Google Firebase receives your IP address. To limit abuse, we count the requests for each hashed IP address. The counter holds only time stamps. The server deletes it after 1 hour.</li>
+</ul>
+<p>We use your data here only to move the login from your phone to your TV. We do not keep it. The phone login by QR code needs no account.</p>
 <h2>Permissions</h2>
 <p>The app asks for no permission that you must approve. It uses network access (INTERNET, ACCESS_NETWORK_STATE). Android libraries in the app also declare WAKE_LOCK, FOREGROUND_SERVICE and RECEIVE_BOOT_COMPLETED for background list updates on the device; they do not send data to us.</p>
 <h2>Content</h2>
@@ -76,9 +123,10 @@
 <h2>This website</h2>
 <p>This site is hosted on GitHub Pages (GitHub, Inc.). The site uses no cookies, no analytics and no tracking. GitHub can log your IP address for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>.</p>
 <h2>Your rights</h2>
-<p>Under the GDPR you can ask for access, correction, deletion, restriction and portability of your personal data, and you can object. We normally hold only support e-mails and Play order data. Firebase usage data has no name and no e-mail address. To find it, send us the installation ID if you know it. You can withdraw your consent at any time in Settings, About, "Share usage data". The withdrawal does not change data that the app sent before. Write to <span class="mail" data-u="izlio" data-d="baseflow.ee">izlio [at] baseflow [dot] ee</span>. You can also complain to the Estonian Data Protection Inspectorate (Andmekaitse Inspektsioon, <a href="https://www.aki.ee">aki.ee</a>) or to the authority in your country.</p>
+<p>Under the GDPR you can ask for access, correction, deletion, restriction and portability of your personal data, and you can object. We hold support e-mails, Play order data, and, if you have an account, the account data described in "Account and sync". Firebase usage data has no name and no e-mail address. To find it, send us the installation ID if you know it. We find an account by the hash of your e-mail address. To prove that the account is yours, we can ask you to request a sign-in code for it. You can withdraw your consent at any time in Settings, About, "Share usage data". The withdrawal does not change data that the app sent before. Write to <span class="mail" data-u="izlio" data-d="baseflow.ee">izlio [at] baseflow [dot] ee</span>. You can also complain to the Estonian Data Protection Inspectorate (Andmekaitse Inspektsioon, <a href="https://www.aki.ee">aki.ee</a>) or to the authority in your country.</p>
 <h2 id="delete">Delete your data</h2>
 <p>Choose Sign out in the app to remove the login. To remove all data on the device, clear the app data in Android Settings or uninstall the app. See the <a href="support.html">support page</a>.</p>
+<p>To delete an izlio account and its server data, use the delete function in the app (see "Account and sync"). If you cannot use the app, write to us. We delete the account within 30 days.</p>
 <p>To ask for the deletion of your usage data in Firebase, write to us. Include the installation ID if you know it. We delete it within 30 days. We keep Play order data only as long as tax law requires.</p>
 <h2>Changes</h2>
 <p>If this policy changes, we publish the new text here and change the date above.</p>
